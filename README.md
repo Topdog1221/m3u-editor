@@ -1,3 +1,25 @@
+> **Note:** This is a personal fork of **[m3ue/m3u-editor](https://github.com/m3ue/m3u-editor)** used only to submit pull requests to the main project.
+> If you are looking to install or use M3U Editor, please go to the official repository: **https://github.com/m3ue/m3u-editor**
+>
+> ### Contributions
+>
+> **Merged**
+> - [#2008](https://github.com/m3ue/m3u-editor/pull/2008): Surface resource write permissions and filter record tool enums
+> - [#2010](https://github.com/m3ue/m3u-editor/pull/2010): Allow password field when creating or updating `playlist_auths`
+> - [#2011](https://github.com/m3ue/m3u-editor/pull/2011): Keep sibling approvals pending and add Approve all / Reject all bar
+> - [#2014](https://github.com/m3ue/m3u-editor/pull/2014): Show active model, elapsed timer, and context window usage in Copilot chat
+> - [#2015](https://github.com/m3ue/m3u-editor/pull/2015): Fix missing row menu actions on AED Profiles index table
+>
+> **Open / Draft**
+> - [#2006](https://github.com/m3ue/m3u-editor/pull/2006): Configurable Copilot max steps setting
+> - [#2009](https://github.com/m3ue/m3u-editor/pull/2009): Enable create and delete via record hooks for playlists, EPGs, aliases, and networks
+> - [#2012](https://github.com/m3ue/m3u-editor/pull/2012): Configurable AI turn timeout and clearer timeout error
+> - [#2013](https://github.com/m3ue/m3u-editor/pull/2013): Custom playlist, playlist, and EPG action tools
+> - [#2016](https://github.com/m3ue/m3u-editor/pull/2016): Add `sports_only` flag on live groups to hide them from outputs
+> - [#2017](https://github.com/m3ue/m3u-editor/pull/2017): Avoid silent ESPN lock skips and forced Refresh Games drops
+
+---
+
 <div align="center">
 
   <img src="./public/favicon.png" width="96">
